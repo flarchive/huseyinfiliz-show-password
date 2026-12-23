@@ -2,14 +2,13 @@
 
 > **Read-only archive of released versions of huseyinfiliz/show-password.** Not for installation: use [Packagist](https://packagist.org/packages/huseyinfiliz/show-password) or the [upstream repository](https://github.com/huseyinfiliz/show-password).
 
-**2** versions archived · Latest: [`2.0.0-beta.1`](https://github.com/flarchive/huseyinfiliz-show-password/tree/archive/v2.0.0-beta.1) (stable: [`1.0.0`](https://github.com/flarchive/huseyinfiliz-show-password/tree/archive/v1.0.0)) · License: `MIT` · Flarum: `^2.0.0-beta`
+**0** versions archived · Latest: [`2.1.0`](https://github.com/flarchive/huseyinfiliz-show-password/tree/archive/v2.1.0) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `2.0.0-beta.1` | 2026-03-12 | `^2.0.0-beta` | [Browse](https://github.com/flarchive/huseyinfiliz-show-password/tree/archive/v2.0.0-beta.1) |
-| `1.0.0` | 2026-03-12 | `^1.8.0` | [Browse](https://github.com/flarchive/huseyinfiliz-show-password/tree/archive/v1.0.0) |
+| — | — | — | — |
 
 Catalog entry: [packages/huseyinfiliz-show-password.json](https://github.com/flarchive/archive-index/blob/main/packages/huseyinfiliz-show-password.json)
 
