@@ -1,0 +1,53 @@
+.ShowPassword-wrapper {
+  position: relative;
+  width: 100%;
+  align-self: stretch;
+
+  > input.FormControl {
+    padding-inline-end: 44px;
+
+    &::-ms-reveal,
+    &::-ms-clear {
+      display: none;
+    }
+  }
+
+  // Match and exceed core's .Form--centered .FormControl[type=...] specificity (0,3,0)
+  // so centered placeholder/text remains balanced while clearing the toggle button.
+  .Form--centered & > input.FormControl[type='password'],
+  .Form--centered & > input.FormControl[type='text'] {
+    padding-inline: 44px;
+  }
+}
+
+.ShowPassword-toggle {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted-color);
+  cursor: pointer;
+  transition: color 0.15s;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--text-color);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: -2px;
+    border-radius: var(--border-radius);
+  }
+
+  .icon {
+    font-size: 16px;
+    line-height: 1;
+  }
+}
