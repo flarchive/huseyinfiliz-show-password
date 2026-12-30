@@ -1,0 +1,14 @@
+/vendor
+node_modules
+composer.lock
+composer.phar
+.phpunit.result.cache
+tests/.phpunit.cache
+/tests/integration/tmp
+js/coverage-ts
+
+.DS_Store
+Thumbs.db
+.vagrant
+.idea
+.vscode
